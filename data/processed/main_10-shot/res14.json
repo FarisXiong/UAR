@@ -1,0 +1,52 @@
+[
+  {
+    "answer": "[[\"mayonnaise\", \"NEGATIVE\"], [\"toast\", \"NEGATIVE\"], [\"ingredients\", \"NEGATIVE\"], [\"cheese\", \"NEUTRAL\"], [\"omelet\", \"NEUTRAL\"], [\"bacon\", \"NEGATIVE\"], [\"plate\", \"NEUTRAL\"]]",
+    "demo_id": "review:They did not have mayonnaise, forgot our toast, left out ingredients (ie cheese in an omelet), below hot temperatures and the bacon was so over cooked it crumbled on the plate when you touched it.",
+    "review": "They did not have mayonnaise, forgot our toast, left out ingredients (ie cheese in an omelet), below hot temperatures and the bacon was so over cooked it crumbled on the plate when you touched it."
+  },
+  {
+    "answer": "[[\"food\", \"NEUTRAL\"], [\"busboy\", \"NEGATIVE\"], [\"waiter\", \"NEGATIVE\"], [\"cheese\", \"NEGATIVE\"], [\"pasta\", \"NEGATIVE\"], [\"water and wine glasses\", \"NEGATIVE\"], [\"meal\", \"NEUTRAL\"], [\"wine\", \"NEUTRAL\"]]",
+    "demo_id": "review:(food was delivered by a busboy, not waiter) We got no cheese offered for the pasta, our water and wine glasses remained EMPTY our entire meal, when we would have easily spent another $20 on wine.",
+    "review": "(food was delivered by a busboy, not waiter) We got no cheese offered for the pasta, our water and wine glasses remained EMPTY our entire meal, when we would have easily spent another $20 on wine."
+  },
+  {
+    "answer": "[[\"fresh tomato sauce\", \"POSITIVE\"], [\"fresh mozz cheese\", \"POSITIVE\"], [\"basil\", \"POSITIVE\"], [\"dough\", \"POSITIVE\"], [\"flour\", \"POSITIVE\"], [\"pizza\", \"POSITIVE\"]]",
+    "demo_id": "review:The combination of fresh tomato sauce, fresh mozz cheese, basil and the dough they make with imported flour, makes this is one of the better pizza's in NY.",
+    "review": "The combination of fresh tomato sauce, fresh mozz cheese, basil and the dough they make with imported flour, makes this is one of the better pizza's in NY."
+  },
+  {
+    "answer": "[[\"Sea Urchin\", \"NEUTRAL\"], [\"chef\", \"NEUTRAL\"], [\"assortment of fish\", \"NEUTRAL\"], [\"Fatty Yellow Tail\", \"NEUTRAL\"], [\"Boton Shrimp\", \"NEUTRAL\"], [\"Blue Fin Torro (Fatty Tuna)\", \"NEUTRAL\"], [\"Sea Eel\", \"NEUTRAL\"]]",
+    "demo_id": "review:Aside from the Sea Urchin, the chef recommended an assortment of fish including Fatty Yellow Tail, Boton Shrimp, Blue Fin Torro (Fatty Tuna), Sea Eel, etc.",
+    "review": "Aside from the Sea Urchin, the chef recommended an assortment of fish including Fatty Yellow Tail, Boton Shrimp, Blue Fin Torro (Fatty Tuna), Sea Eel, etc."
+  },
+  {
+    "answer": "[[\"tuna tartare\", \"POSITIVE\"], [\"sake\", \"POSITIVE\"], [\"mushroom ravioli\", \"POSITIVE\"], [\"pinot noir\", \"POSITIVE\"], [\"chocolate sampler\", \"POSITIVE\"], [\"dessert wine\", \"POSITIVE\"]]",
+    "demo_id": "review:I had the tuna tartare with sake, mushroom ravioli with pinot noir, and the chocolate sampler with a dessert wine for $49.",
+    "review": "I had the tuna tartare with sake, mushroom ravioli with pinot noir, and the chocolate sampler with a dessert wine for $49."
+  },
+  {
+    "answer": "[[\"Thia food\", \"POSITIVE\"]]",
+    "demo_id": "review:If you live in Upper Manhattan, Siam Square is THE place for Thia food.",
+    "review": "If you live in Upper Manhattan, Siam Square is THE place for Thia food."
+  },
+  {
+    "answer": "[[\"bruscetta\", \"NEGATIVE\"], [\"salads\", \"POSITIVE\"], [\"mix of greens\", \"POSITIVE\"], [\"iceberg\", \"NEUTRAL\"], [\"dishes\", \"POSITIVE\"], [\"served\", \"POSITIVE\"]]",
+    "demo_id": "review:The bruscetta is a bit soggy, but the salads were fresh, included a nice mix of greens (not iceberg) all dishes are served piping hot from the kitchen.",
+    "review": "The bruscetta is a bit soggy, but the salads were fresh, included a nice mix of greens (not iceberg) all dishes are served piping hot from the kitchen."
+  },
+  {
+    "answer": "[[\"Scallion Pancake\", \"POSITIVE\"], [\"vegetable juice\", \"POSITIVE\"], [\"Guizhou Chicken\", \"POSITIVE\"], [\"Shredded Squid Family Style\", \"POSITIVE\"], [\"Sichuan Spicy Soft Shell Crab\", \"POSITIVE\"], [\"Shuizhu Fish\", \"POSITIVE\"], [\"Sichuan food\", \"NEUTRAL\"]]",
+    "demo_id": "review:my picks are:  - Scallion Pancake (fried with vegetable juice, very special and tasty)  - Guizhou Chicken  - Shredded Squid Family Style (one of my personal favorites)  - Sichuan Spicy Soft Shell Crab  - Shuizhu Fish (this one is for hardcore Sichuan food fans, I wouldn't recommend to my American friends as it's very spicy.",
+    "review": "my picks are:  - Scallion Pancake (fried with vegetable juice, very special and tasty)  - Guizhou Chicken  - Shredded Squid Family Style (one of my personal favorites)  - Sichuan Spicy Soft Shell Crab  - Shuizhu Fish (this one is for hardcore Sichuan food fans, I wouldn't recommend to my American friends as it's very spicy."
+  },
+  {
+    "answer": "[[\"cart attendant\", \"NEGATIVE\"], [\"lotus leaf wrapped rice\", \"NEUTRAL\"], [\"rice\", \"NEUTRAL\"]]",
+    "demo_id": "review:Ive asked a cart attendant for a lotus leaf wrapped rice and she replied back rice and just walked away.",
+    "review": "Ive asked a cart attendant for a lotus leaf wrapped rice and she replied back rice and just walked away."
+  },
+  {
+    "answer": "[[\"Quality of food\", \"POSITIVE\"], [\"price\", \"POSITIVE\"], [\"pork\", \"POSITIVE\"], [\"fish\", \"POSITIVE\"], [\"chicken\", \"POSITIVE\"], [\"lamb\", \"POSITIVE\"], [\"vegetables\", \"POSITIVE\"]]",
+    "demo_id": "review:Quality of food is excellent and price is cheap, stick to pork, fish, chicken, lamb and vegetables.",
+    "review": "Quality of food is excellent and price is cheap, stick to pork, fish, chicken, lamb and vegetables."
+  }
+]

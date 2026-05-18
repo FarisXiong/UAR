@@ -1,0 +1,52 @@
+[
+  {
+    "answer": "REALIZATION",
+    "demo_id": "text:History was written by the victors. Now we have history witten by the real truth agreed upon the everybody on the network",
+    "text": "History was written by the victors. Now we have history witten by the real truth agreed upon the everybody on the network"
+  },
+  {
+    "answer": "JOY",
+    "demo_id": "text:Happy Birthday!",
+    "text": "Happy Birthday!"
+  },
+  {
+    "answer": "NEUTRAL",
+    "demo_id": "text:That’s my neighbor!",
+    "text": "That’s my neighbor!"
+  },
+  {
+    "answer": "REMORSE",
+    "demo_id": "text:I think they'd do ok (Sorry but as an INTJ a lack of my thoughts here is also bothering me, too)",
+    "text": "I think they'd do ok (Sorry but as an INTJ a lack of my thoughts here is also bothering me, too)"
+  },
+  {
+    "answer": "CURIOSITY",
+    "demo_id": "text:Someone who wants to drink like half a pint of Jim Beam, that's who!",
+    "text": "Someone who wants to drink like half a pint of Jim Beam, that's who!"
+  },
+  {
+    "answer": "ANGER",
+    "demo_id": "text:I've removed your post for witch hunting. Please be mindful of that in the future.",
+    "text": "I've removed your post for witch hunting. Please be mindful of that in the future."
+  },
+  {
+    "answer": "RELIEF",
+    "demo_id": "text:Lucky he didn't jackknife.",
+    "text": "Lucky he didn't jackknife."
+  },
+  {
+    "answer": "PRIDE",
+    "demo_id": "text:I'm so proud of you!",
+    "text": "I'm so proud of you!"
+  },
+  {
+    "answer": "NERVOUSNESS",
+    "demo_id": "text:Yikes that made me tense up. Not sure I was breathing. 10/10. Very painful looking",
+    "text": "Yikes that made me tense up. Not sure I was breathing. 10/10. Very painful looking"
+  },
+  {
+    "answer": "APPROVAL",
+    "demo_id": "text:Ok you're right, I amend my statement to give one to anyone who wants one and can meet certain qualifications. Just like getting a business permit.",
+    "text": "Ok you're right, I amend my statement to give one to anyone who wants one and can meet certain qualifications. Just like getting a business permit."
+  }
+]

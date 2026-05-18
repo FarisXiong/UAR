@@ -1,0 +1,52 @@
+[
+  {
+    "answer": "[[\"Sony Sonic Stage software\", \"NEUTRAL\"], [\"speakers\", \"POSITIVE\"], [\"subwoofer\", \"POSITIVE\"], [\"bluetooth mouse\", \"NEUTRAL\"], [\"bluetooth enabled\", \"NEGATIVE\"], [\"extended life battery\", \"NEUTRAL\"], [\"Docking port\", \"NEUTRAL\"]]",
+    "demo_id": "review:That included the extra Sony Sonic Stage software, the speakers and the subwoofer I got (that WAS worth the money), the bluetooth mouse for my supposedly bluetooth enabled computer, the extended life battery and the Docking port.",
+    "review": "That included the extra Sony Sonic Stage software, the speakers and the subwoofer I got (that WAS worth the money), the bluetooth mouse for my supposedly bluetooth enabled computer, the extended life battery and the Docking port."
+  },
+  {
+    "answer": "[[\"applications\", \"POSITIVE\"], [\"Internet tabs\", \"POSITIVE\"], [\"programs\", \"NEUTRAL\"]]",
+    "demo_id": "review:Seems to slow down occassionally but can run many applications (ie Internet tabs, programs, etc) simultaneously.",
+    "review": "Seems to slow down occassionally but can run many applications (ie Internet tabs, programs, etc) simultaneously."
+  },
+  {
+    "answer": "[[\"programs\", \"NEUTRAL\"], [\"school or office use\", \"NEUTRAL\"], [\"Pages\", \"NEUTRAL\"], [\"Numbers\", \"NEUTRAL\"], [\"Keynote\", \"NEUTRAL\"], [\"music\", \"NEUTRAL\"], [\"Garageband\", \"NEUTRAL\"], [\"photo management\", \"NEUTRAL\"], [\"Photo Booth\", \"NEUTRAL\"], [\"iPhoto\", \"NEUTRAL\"], [\"video-editing\", \"NEUTRAL\"], [\"movie-making\", \"NEUTRAL\"], [\"iMovie\", \"NEUTRAL\"]]",
+    "demo_id": "review:There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc.",
+    "review": "There are several programs for school or office use (Pages, Numbers, Keynote, etc.), music (Garageband), photo management (Photo Booth, iPhoto), video-editing or movie-making (iMovie), etc."
+  },
+  {
+    "answer": "[[\"headphone\", \"NEGATIVE\"], [\"mic jack\", \"NEGATIVE\"], [\"touch-pad\", \"NEUTRAL\"], [\"touch-pad\", \"NEGATIVE\"], [\"headphones\", \"NEGATIVE\"], [\"mic\", \"NEGATIVE\"]]",
+    "demo_id": "review:the headphone and mic jack are in front of touch-pad making the touch-pad hard to use when using headphones/mic, not to mention the laptop was designed for right handed person.",
+    "review": "the headphone and mic jack are in front of touch-pad making the touch-pad hard to use when using headphones/mic, not to mention the laptop was designed for right handed person."
+  },
+  {
+    "answer": "[[\"iWork\", \"NEUTRAL\"], [\"programs\", \"NEUTRAL\"], [\"word processing\", \"NEUTRAL\"], [\"spreadsheets\", \"NEUTRAL\"], [\"presentations\", \"NEUTRAL\"], [\"Microsoft Office\", \"NEUTRAL\"]]",
+    "demo_id": "review:I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office).",
+    "review": "I also purchased iWork to go with it which has programs for word processing, spreadsheets, and presentations (similar to Microsoft Office)."
+  },
+  {
+    "answer": "[[\"runs\", \"POSITIVE\"], [\"iLife software\", \"POSITIVE\"], [\"iPhoto\", \"POSITIVE\"], [\"iMovie\", \"POSITIVE\"], [\"iWeb\", \"POSITIVE\"], [\"iTunes\", \"POSITIVE\"], [\"GarageBand\", \"POSITIVE\"]]",
+    "demo_id": "review:The computer runs very fast with no problems and the iLife software that comes with it (iPhoto, iMovie, iWeb, iTunes, GarageBand) is all very helpful as well.",
+    "review": "The computer runs very fast with no problems and the iLife software that comes with it (iPhoto, iMovie, iWeb, iTunes, GarageBand) is all very helpful as well."
+  },
+  {
+    "answer": "[[\"Snow Leopard\", \"POSITIVE\"], [\"CPU\", \"NEGATIVE\"], [\"spinning wheel\", \"NEGATIVE\"], [\"Office Mac applications\", \"NEGATIVE\"], [\"Word\", \"NEGATIVE\"], [\"Excel\", \"NEGATIVE\"]]",
+    "demo_id": "review:Even though it is running Snow Leopard, 2.4 GHz C2D is a bit of an antiquated CPU and thus the occasional spinning wheel would appear when running Office Mac applications such as Word or Excel.",
+    "review": "Even though it is running Snow Leopard, 2.4 GHz C2D is a bit of an antiquated CPU and thus the occasional spinning wheel would appear when running Office Mac applications such as Word or Excel."
+  },
+  {
+    "answer": "[[\"size\", \"POSITIVE\"], [\"space\", \"NEGATIVE\"]]",
+    "demo_id": "review:The size is perfect and I do not recomend anything bigger except for any person who can exceed the limited space it gives you.",
+    "review": "The size is perfect and I do not recomend anything bigger except for any person who can exceed the limited space it gives you."
+  },
+  {
+    "answer": "[[\"Dreamweaver\", \"NEUTRAL\"], [\"Final Cut Pro 7\", \"NEUTRAL\"], [\"Photoshop\", \"NEUTRAL\"], [\"Safari\", \"NEUTRAL\"], [\"Firefox\", \"NEUTRAL\"], [\"MSN Messenger\", \"NEUTRAL\"], [\"applications\", \"NEUTRAL\"]]",
+    "demo_id": "review:I run Dreamweaver, Final Cut Pro 7, Photoshop, Safari, Firefox, MSN Messenger and a few other applications constantly at the same time.",
+    "review": "I run Dreamweaver, Final Cut Pro 7, Photoshop, Safari, Firefox, MSN Messenger and a few other applications constantly at the same time."
+  },
+  {
+    "answer": "[[\"processor\", \"POSITIVE\"], [\"memory\", \"POSITIVE\"], [\"hard drive\", \"POSITIVE\"], [\"web cam\", \"POSITIVE\"], [\"screen\", \"POSITIVE\"], [\"features\", \"POSITIVE\"]]",
+    "demo_id": "review:The dv4 boasted a faster processor, more memory, and a bigger hard drive than my old computer, plus a better quality web cam, nicer screen, and many other features.",
+    "review": "The dv4 boasted a faster processor, more memory, and a bigger hard drive than my old computer, plus a better quality web cam, nicer screen, and many other features."
+  }
+]

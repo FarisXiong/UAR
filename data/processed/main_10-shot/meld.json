@@ -1,0 +1,72 @@
+[
+  {
+    "answer": "JOY",
+    "conversation": "Utterance 8 | Monica | Wait! Did you say 'G.Stephanopoulos?'\nUtterance 9 | Monica | Wait, was this a-a small mediterranean guy with curiously intelligent good looks?\nUtterance 10 | Monica | Was he wearing a stunning blue suit?\nUtterance 11 | Phoebe | And-and a power tie?\nUtterance 12 | Monica | Oh God.\nUtterance 13 | Monica | Are you nuts?! We've got George Stephanopoulos' pizza!\nUtterance 14 | Rachel | Uh, Pheebs? Who's George Snuffalopagus?",
+    "demo_id": "Utterance 8 | Monica | Wait! Did you say 'G.Stephanopoulos?'\nUtterance 9 | Monica | Wait, was this a-a small mediterranean guy with curiously intelligent good looks?\nUtterance 10 | Monica | Was he wearing a stunning blue suit?\nUtterance 11 | Phoebe | And-and a power tie?\nUtterance 12 | Monica | Oh God.\nUtterance 13 | Monica | Are you nuts?! We've got George Stephanopoulos' pizza!\nUtterance 14 | Rachel | Uh, Pheebs? Who's George Snuffalopagus?|||11",
+    "utterance_content": "And-and a power tie?",
+    "utterance_num_id": "11"
+  },
+  {
+    "answer": "SURPRISE",
+    "conversation": "Utterance 0 | Ross | Thats right, I love you! And-and Im gonna play with you all the time.\nUtterance 1 | Phoebe | How can you let him talk to your crotch like that?\nUtterance 2 | Rachel | Hes talking to the baby.\nUtterance 3 | Phoebe | Ohh!\nUtterance 4 | Phoebe | Okay!\nUtterance 5 | Phoebe | Okay, cause when-when he said, \"I cant wait to hear your first words,\" I thought, \"Theres a trick.\"\nUtterance 6 | Rachel | Okay. Well, I gotta go you guys. Ill see you later.",
+    "demo_id": "Utterance 0 | Ross | Thats right, I love you! And-and Im gonna play with you all the time.\nUtterance 1 | Phoebe | How can you let him talk to your crotch like that?\nUtterance 2 | Rachel | Hes talking to the baby.\nUtterance 3 | Phoebe | Ohh!\nUtterance 4 | Phoebe | Okay!\nUtterance 5 | Phoebe | Okay, cause when-when he said, \"I cant wait to hear your first words,\" I thought, \"Theres a trick.\"\nUtterance 6 | Rachel | Okay. Well, I gotta go you guys. Ill see you later.|||3",
+    "utterance_content": "Ohh!",
+    "utterance_num_id": "3"
+  },
+  {
+    "answer": "FEAR",
+    "conversation": "Utterance 0 | Chandler | Come on Chloe! Finish up with your customer first. Come on Chloe! Come on Chloe!!\nUtterance 1 | Issac | Can I help you?\nUtterance 2 | Chandler | Uh-oh.\nUtterance 3 | Joey | Uh, y'know what, were having second thoughts about our copying needs. And well need a little more time to think about it.\nUtterance 4 | Issac | Chloe, switch with me, theres some guys here that got a crush on you.\nUtterance 5 | Chandler | Okay, that hurt us.",
+    "demo_id": "Utterance 0 | Chandler | Come on Chloe! Finish up with your customer first. Come on Chloe! Come on Chloe!!\nUtterance 1 | Issac | Can I help you?\nUtterance 2 | Chandler | Uh-oh.\nUtterance 3 | Joey | Uh, y'know what, were having second thoughts about our copying needs. And well need a little more time to think about it.\nUtterance 4 | Issac | Chloe, switch with me, theres some guys here that got a crush on you.\nUtterance 5 | Chandler | Okay, that hurt us.|||2",
+    "utterance_content": "Uh-oh.",
+    "utterance_num_id": "2"
+  },
+  {
+    "answer": "SADNESS",
+    "conversation": "Utterance 11 | Joey | When I had insurance I could get hit by a bus or catch on fire, yknow?\nUtterance 12 | Joey | And it wouldnt matter.\nUtterance 13 | Joey | Now I gotta be careful?\nUtterance 14 | Chandler | Im sorry man, theres never a good time to  stop catching on fire.\nUtterance 15 | Joey | All right well, I guess I gotta go get a job. Im gonna go see my agent.\nUtterance 16 | Chandler | Okay, make sure you look both ways before you cross the street.\nUtterance 17 | Joey | look both ways before you cross the street.",
+    "demo_id": "Utterance 11 | Joey | When I had insurance I could get hit by a bus or catch on fire, yknow?\nUtterance 12 | Joey | And it wouldnt matter.\nUtterance 13 | Joey | Now I gotta be careful?\nUtterance 14 | Chandler | Im sorry man, theres never a good time to  stop catching on fire.\nUtterance 15 | Joey | All right well, I guess I gotta go get a job. Im gonna go see my agent.\nUtterance 16 | Chandler | Okay, make sure you look both ways before you cross the street.\nUtterance 17 | Joey | look both ways before you cross the street.|||14",
+    "utterance_content": "Im sorry man, theres never a good time to  stop catching on fire.",
+    "utterance_num_id": "14"
+  },
+  {
+    "answer": "ANGER",
+    "conversation": "Utterance 0 | Mike | Ok, so it's a tie again, 41 to 41.\nUtterance 1 | Chandler | Ok, look! Enough is enough!\nUtterance 2 | Monica | No, I have just to have two more points to beat him!\nUtterance 3 | Chandler | Monica, that was also true an\nUtterance 4 | Monica | I can't just walk away! I've put in four hours!",
+    "demo_id": "Utterance 0 | Mike | Ok, so it's a tie again, 41 to 41.\nUtterance 1 | Chandler | Ok, look! Enough is enough!\nUtterance 2 | Monica | No, I have just to have two more points to beat him!\nUtterance 3 | Chandler | Monica, that was also true an\nUtterance 4 | Monica | I can't just walk away! I've put in four hours!|||1",
+    "utterance_content": "Ok, look! Enough is enough!",
+    "utterance_num_id": "1"
+  },
+  {
+    "answer": "DISGUST",
+    "conversation": "Utterance 12 | Phoebe | And shame on you!\nUtterance 13 | Phoebe | And shame on all of you!\nUtterance 14 | Phoebe | Youre disgusting!\nUtterance 15 | Phoebe | Especially you  with that!",
+    "demo_id": "Utterance 12 | Phoebe | And shame on you!\nUtterance 13 | Phoebe | And shame on all of you!\nUtterance 14 | Phoebe | Youre disgusting!\nUtterance 15 | Phoebe | Especially you  with that!|||15",
+    "utterance_content": "Especially you  with that!",
+    "utterance_num_id": "15"
+  },
+  {
+    "answer": "NEUTRAL",
+    "conversation": "Utterance 14 | Joey | They loved me!\nUtterance 15 | Joey | Oh my God!\nUtterance 16 | Joey | Are you kidding me? I never rent a movie without it!  Oh.  Uh, okay uh let me call you back.\nUtterance 17 | Phoebe | Whats the matter?\nUtterance 18 | Joey | They want me to be totally naked in the movie!\nUtterance 19 | Monica | Wow!\nUtterance 20 | Joey | I know! My grandmothers gonna see this!",
+    "demo_id": "Utterance 14 | Joey | They loved me!\nUtterance 15 | Joey | Oh my God!\nUtterance 16 | Joey | Are you kidding me? I never rent a movie without it!  Oh.  Uh, okay uh let me call you back.\nUtterance 17 | Phoebe | Whats the matter?\nUtterance 18 | Joey | They want me to be totally naked in the movie!\nUtterance 19 | Monica | Wow!\nUtterance 20 | Joey | I know! My grandmothers gonna see this!|||17",
+    "utterance_content": "Whats the matter?",
+    "utterance_num_id": "17"
+  },
+  {
+    "answer": "ANGER",
+    "conversation": "Utterance 10 | Ross | Even though you do do a good Bob impression, I'm thinkin' when she sees you tomorow, she's probably gonna realize, \"Hey, you're not Bob.\"\nUtterance 11 | Chandler | I'm hoping that when Bob doesn't show up, she will seek comfort in the open arms of the wry stranger at the next table.\nUtterance 12 | Ross | Oh my god. You are pure evil.\nUtterance 13 | Chandler | Ok, pure evil , horny and alone . I've done this",
+    "demo_id": "Utterance 10 | Ross | Even though you do do a good Bob impression, I'm thinkin' when she sees you tomorow, she's probably gonna realize, \"Hey, you're not Bob.\"\nUtterance 11 | Chandler | I'm hoping that when Bob doesn't show up, she will seek comfort in the open arms of the wry stranger at the next table.\nUtterance 12 | Ross | Oh my god. You are pure evil.\nUtterance 13 | Chandler | Ok, pure evil , horny and alone . I've done this|||13",
+    "utterance_content": "Ok, pure evil , horny and alone . I've done this",
+    "utterance_num_id": "13"
+  },
+  {
+    "answer": "JOY",
+    "conversation": "Utterance 0 | Chandler | Can you people not see me?!\nUtterance 1 | Rachel | So, will you talk to him?\nUtterance 2 | Joey | I dont know Rach.\nUtterance 3 | Rachel | Oh, come on! Ill give you ten free\nUtterance 4 | Joey | One!  No ten! You said ten! You cant take that back!",
+    "demo_id": "Utterance 0 | Chandler | Can you people not see me?!\nUtterance 1 | Rachel | So, will you talk to him?\nUtterance 2 | Joey | I dont know Rach.\nUtterance 3 | Rachel | Oh, come on! Ill give you ten free\nUtterance 4 | Joey | One!  No ten! You said ten! You cant take that back!|||0",
+    "utterance_content": "Can you people not see me?!",
+    "utterance_num_id": "0"
+  },
+  {
+    "answer": "SADNESS",
+    "conversation": "Utterance 0 | Chandler | Yknow when we move in together, can I get a gumball machine?\nUtterance 1 | Monica | Of course! Joey wouldnt let you have one?\nUtterance 2 | Chandler | No. When it comes to sweets, hes surprisingly strict.\nUtterance 3 | Monica | Hey, have you figured out a way to tell him youre moving out?\nUtterance 4 | Chandler | No, no, I keep trying, yknow?",
+    "demo_id": "Utterance 0 | Chandler | Yknow when we move in together, can I get a gumball machine?\nUtterance 1 | Monica | Of course! Joey wouldnt let you have one?\nUtterance 2 | Chandler | No. When it comes to sweets, hes surprisingly strict.\nUtterance 3 | Monica | Hey, have you figured out a way to tell him youre moving out?\nUtterance 4 | Chandler | No, no, I keep trying, yknow?|||1",
+    "utterance_content": "Of course! Joey wouldnt let you have one?",
+    "utterance_num_id": "1"
+  }
+]

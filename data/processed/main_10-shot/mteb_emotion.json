@@ -1,0 +1,52 @@
+[
+  {
+    "answer": "JOY",
+    "demo_id": "text:ive talked with her telling her that sometimes i feel shes not sincere",
+    "text": "ive talked with her telling her that sometimes i feel shes not sincere"
+  },
+  {
+    "answer": "ANGER",
+    "demo_id": "text:i realized today that i dont know what i want and thats the primary reason why i feel so dissatisfied so often",
+    "text": "i realized today that i dont know what i want and thats the primary reason why i feel so dissatisfied so often"
+  },
+  {
+    "answer": "SADNESS",
+    "demo_id": "text:im starting to feel a dull pain at the front of my head between my eyes",
+    "text": "im starting to feel a dull pain at the front of my head between my eyes"
+  },
+  {
+    "answer": "FEAR",
+    "demo_id": "text:i said feeling strange uttering those words but space flight was still a pretty novel way of traveling in my time",
+    "text": "i said feeling strange uttering those words but space flight was still a pretty novel way of traveling in my time"
+  },
+  {
+    "answer": "LOVE",
+    "demo_id": "text:i need to feel like im accepted and that i matter and that im loved",
+    "text": "i need to feel like im accepted and that i matter and that im loved"
+  },
+  {
+    "answer": "SURPRISE",
+    "demo_id": "text:im feeling a little overwhelmed here recently",
+    "text": "im feeling a little overwhelmed here recently"
+  },
+  {
+    "answer": "SURPRISE",
+    "demo_id": "text:i was feeling quite impressed with myself for taking just eight months to finish just the lyrics for one fairly simple though sufficiently tortured emo song",
+    "text": "i was feeling quite impressed with myself for taking just eight months to finish just the lyrics for one fairly simple though sufficiently tortured emo song"
+  },
+  {
+    "answer": "JOY",
+    "demo_id": "text:i feel like i can still hear her cute voice in my ears",
+    "text": "i feel like i can still hear her cute voice in my ears"
+  },
+  {
+    "answer": "ANGER",
+    "demo_id": "text:i actually feel inside which is so dangerous because apart from my shoulder i feel really amazing",
+    "text": "i actually feel inside which is so dangerous because apart from my shoulder i feel really amazing"
+  },
+  {
+    "answer": "SADNESS",
+    "demo_id": "text:i got a bad feeling ryodan doesn t plan to leave me alone in there too long with all those computers",
+    "text": "i got a bad feeling ryodan doesn t plan to leave me alone in there too long with all those computers"
+  }
+]

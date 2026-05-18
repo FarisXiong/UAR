@@ -1,0 +1,62 @@
+[
+  {
+    "answer": "NONE",
+    "demo_id": "tweet:@BarbraStreisand @thedavidcrosby The campaign to blame China is about to get kickstarted. The misinformation campaign is going to be epic. #COVIDIOTS #45WorstPresidentInHistory|||target:fauci",
+    "target": "fauci",
+    "tweet": "@BarbraStreisand @thedavidcrosby The campaign to blame China is about to get kickstarted. The misinformation campaign is going to be epic. #COVIDIOTS #45WorstPresidentInHistory"
+  },
+  {
+    "answer": "AGAINST",
+    "demo_id": "tweet:I want to sue Newsom and enjoin his order preventing schools from reopening. Looking for an attorney. #RecallGavinNewsom|||target:school closures",
+    "target": "school closures",
+    "tweet": "I want to sue Newsom and enjoin his order preventing schools from reopening. Looking for an attorney. #RecallGavinNewsom"
+  },
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:Watching the @penguins play in an empty arena is sad. Mostly because people won't wear freaking masks so this is what it has come to.|||target:face masks",
+    "target": "face masks",
+    "tweet": "Watching the @penguins play in an empty arena is sad. Mostly because people won't wear freaking masks so this is what it has come to."
+  },
+  {
+    "answer": "AGAINST",
+    "demo_id": "tweet:@ramcct @JohmBoFlavin @RichardGrenell This is how the #DeepState gets us... they realize that the majority of America, and in this case, the globe, has a short-term memory. Just look up how they literally changed the definition of \"Quarantine\" to mean \"keeping healthy people away from the sick\".|||target:face masks",
+    "target": "face masks",
+    "tweet": "@ramcct @JohmBoFlavin @RichardGrenell This is how the #DeepState gets us... they realize that the majority of America, and in this case, the globe, has a short-term memory. Just look up how they literally changed the definition of \"Quarantine\" to mean \"keeping healthy people away from the sick\"."
+  },
+  {
+    "answer": "NONE",
+    "demo_id": "tweet:We are more than happy to showcase all the hard work being put in by the schools, teachers, and the management. Work with us to come up with a solution that works for everyone!|||target:school closures",
+    "target": "school closures",
+    "tweet": "We are more than happy to showcase all the hard work being put in by the schools, teachers, and the management. Work with us to come up with a solution that works for everyone!"
+  },
+  {
+    "answer": "NONE",
+    "demo_id": "tweet::notes::arrow_forward:Hawahoo @iamSlimCase   On #TRENDVILLA @fomaliciousbabe @Akpos_carrytalk @Djitchyfingazz #spinning:repeat_one: LISTENLIVEON #OURAPPONPLAYSTORE AND #WEBSITEONBIO|||target:stay at home orders",
+    "target": "stay at home orders",
+    "tweet": ":notes::arrow_forward:Hawahoo @iamSlimCase   On #TRENDVILLA @fomaliciousbabe @Akpos_carrytalk @Djitchyfingazz #spinning:repeat_one: LISTENLIVEON #OURAPPONPLAYSTORE AND #WEBSITEONBIO"
+  },
+  {
+    "answer": "NONE",
+    "demo_id": "tweet:4. We need Vaccines Urgently! \n\nWe need microchips if that will help against the Invisible Enemy!\n\nIt requires advanced medicinal methods if we are to return to a new normal!\n\nWe need more than social rules - we need a sustainable solution urgently! :raised_fist_medium-dark_skin_tone:|||target:school closures",
+    "target": "school closures",
+    "tweet": "4. We need Vaccines Urgently! \n\nWe need microchips if that will help against the Invisible Enemy!\n\nIt requires advanced medicinal methods if we are to return to a new normal!\n\nWe need more than social rules - we need a sustainable solution urgently! :raised_fist_medium-dark_skin_tone:"
+  },
+  {
+    "answer": "AGAINST",
+    "demo_id": "tweet:@JoyByrnes3 I know - he's a liar. Fauci was talking at the man to his right - without a mask.|||target:fauci",
+    "target": "fauci",
+    "tweet": "@JoyByrnes3 I know - he's a liar. Fauci was talking at the man to his right - without a mask."
+  },
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:Welp. My immuno-compromised husband &amp; I can't go on evening walks in the park anymore because here in Pittsburgh, the HOTSPOT of PA, only about 1/3 of people are wearing masks. \n\nHey Pittsburgh, if you're going out, WEAR YOUR MASKS!\n#Pittsburgh|||target:face masks",
+    "target": "face masks",
+    "tweet": "Welp. My immuno-compromised husband &amp; I can't go on evening walks in the park anymore because here in Pittsburgh, the HOTSPOT of PA, only about 1/3 of people are wearing masks. \n\nHey Pittsburgh, if you're going out, WEAR YOUR MASKS!\n#Pittsburgh"
+  },
+  {
+    "answer": "NONE",
+    "demo_id": "tweet:@HJBosch21 It's like the ball knew about COVID-19|||target:stay at home orders",
+    "target": "stay at home orders",
+    "tweet": "@HJBosch21 It's like the ball knew about COVID-19"
+  }
+]

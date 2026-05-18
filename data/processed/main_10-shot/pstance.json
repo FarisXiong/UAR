@@ -1,0 +1,62 @@
+[
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:Tonight, #joebiden: said he will NEVER deport anyone, will BAN oil drilling and fracking, and will KILL the Hyde Amendment... Good grief. #DemocraticDebate #DemDebate|||target:Joe Biden",
+    "target": "Joe Biden",
+    "tweet": "Tonight, #joebiden: said he will NEVER deport anyone, will BAN oil drilling and fracking, and will KILL the Hyde Amendment... Good grief. #DemocraticDebate #DemDebate"
+  },
+  {
+    "answer": "AGAINST",
+    "demo_id": "tweet:Paul #Manafort, a mysterious Russian jet, and a secret meeting - A private jet linked to a Russian oligarch flew to the U.S. at a key time in the 2016 election | #Trump #Russia #Ukraine #Mueller|||target:Donald Trump",
+    "target": "Donald Trump",
+    "tweet": "Paul #Manafort, a mysterious Russian jet, and a secret meeting - A private jet linked to a Russian oligarch flew to the U.S. at a key time in the 2016 election | #Trump #Russia #Ukraine #Mueller"
+  },
+  {
+    "answer": "AGAINST",
+    "demo_id": "tweet:What's going on with the investigation by the Florida State Bar into #mattgaetz's witness tampering? Can one of these criminals please be held accountable? #IndividualOne #Trump|||target:Donald Trump",
+    "target": "Donald Trump",
+    "tweet": "What's going on with the investigation by the Florida State Bar into #mattgaetz's witness tampering? Can one of these criminals please be held accountable? #IndividualOne #Trump"
+  },
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:Won ti settle eh, marlians how far Jes for fun #DonaldTrump|||target:Donald Trump",
+    "target": "Donald Trump",
+    "tweet": "Won ti settle eh, marlians how far Jes for fun #DonaldTrump"
+  },
+  {
+    "answer": "AGAINST",
+    "demo_id": "tweet:Maybe if the #Obama-#Biden administration had done more than just talk for 8 years ...|||target:Joe Biden",
+    "target": "Joe Biden",
+    "tweet": "Maybe if the #Obama-#Biden administration had done more than just talk for 8 years ..."
+  },
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:.@maddow YES! This is one of the #GOP talking points that bugs me most. #FusionGPS research into @realdonaldtrump was *FIRST* funded by Republicans. THE REPUBLICANS Dem commentators need to stop forgetting that when battling lies from #GOPTraitors|||target:Donald Trump",
+    "target": "Donald Trump",
+    "tweet": ".@maddow YES! This is one of the #GOP talking points that bugs me most. #FusionGPS research into @realdonaldtrump was *FIRST* funded by Republicans. THE REPUBLICANS Dem commentators need to stop forgetting that when battling lies from #GOPTraitors"
+  },
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:That's WHAT you get with SOULLESS CAPITALISM! No MEDICARE4A or sick time! NO living WAGE to be able to SAVE for or withstand an EMERGENCY! #BernieSanders should have BEEN CANDIDATE in 2016...then maybe THINGS would be different NOW when his policies ARE DESPERATELY NEEDED!|||target:Bernie Sanders",
+    "target": "Bernie Sanders",
+    "tweet": "That's WHAT you get with SOULLESS CAPITALISM! No MEDICARE4A or sick time! NO living WAGE to be able to SAVE for or withstand an EMERGENCY! #BernieSanders should have BEEN CANDIDATE in 2016...then maybe THINGS would be different NOW when his policies ARE DESPERATELY NEEDED!"
+  },
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:I do not think that he is 'owed' things beyond our respect and solidarity. I do, however, think that he is by far the best candidate on offer, with the most clarity on the most issues, and that he is a very decent person. #Bernie|||target:Bernie Sanders",
+    "target": "Bernie Sanders",
+    "tweet": "I do not think that he is 'owed' things beyond our respect and solidarity. I do, however, think that he is by far the best candidate on offer, with the most clarity on the most issues, and that he is a very decent person. #Bernie"
+  },
+  {
+    "answer": "AGAINST",
+    "demo_id": "tweet:I am sorry he unfollowed you tho. I dont know why he would do that. I dont think it should cause you to lose respect for him, tho. @1689Jeff blocked me over a year ago bc I was #NeverTrump, and it saddens me to this day. So I can empathize.|||target:Donald Trump",
+    "target": "Donald Trump",
+    "tweet": "I am sorry he unfollowed you tho. I dont know why he would do that. I dont think it should cause you to lose respect for him, tho. @1689Jeff blocked me over a year ago bc I was #NeverTrump, and it saddens me to this day. So I can empathize."
+  },
+  {
+    "answer": "FAVOR",
+    "demo_id": "tweet:Nigel, what do you think about Bercow personally prohibiting @realDonaldTrump from speaking to Parliament in either Chamber? (Us God-Fearing, conservative American Patriots think he is spewing rubbish!) #MEGA #Brexit|||target:Donald Trump",
+    "target": "Donald Trump",
+    "tweet": "Nigel, what do you think about Bercow personally prohibiting @realDonaldTrump from speaking to Parliament in either Chamber? (Us God-Fearing, conservative American Patriots think he is spewing rubbish!) #MEGA #Brexit"
+  }
+]

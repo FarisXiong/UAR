@@ -1,0 +1,52 @@
+[
+  {
+    "answer": "[[\"meat\", \"POSITIVE\"], [\"sauces\", \"POSITIVE\"], [\"kimchi\", \"POSITIVE\"], [\"salad\", \"POSITIVE\"], [\"meal\", \"POSITIVE\"], [\"service\", \"POSITIVE\"]]",
+    "demo_id": "review:The meat is fresh, the sauces are great, you get kimchi and a salad free with your meal and service is good too.",
+    "review": "The meat is fresh, the sauces are great, you get kimchi and a salad free with your meal and service is good too."
+  },
+  {
+    "answer": "[[\"dim sum\", \"NEUTRAL\"]]",
+    "demo_id": "review:The rest of the dim sum, though pricey by Chinatown standards, is worth it.",
+    "review": "The rest of the dim sum, though pricey by Chinatown standards, is worth it."
+  },
+  {
+    "answer": "[[\"tables\", \"NEGATIVE\"], [\"candle-light\", \"POSITIVE\"], [\"food\", \"POSITIVE\"], [\"service\", \"POSITIVE\"]]",
+    "demo_id": "review:Although the tables may be closely situated, the candle-light, food-quality and service overcompensate.",
+    "review": "Although the tables may be closely situated, the candle-light, food-quality and service overcompensate."
+  },
+  {
+    "answer": "[[\"Appetizers\", \"NEUTRAL\"], [\"waiter\", \"NEGATIVE\"], [\"potato stuff kanish\", \"POSITIVE\"]]",
+    "demo_id": "review:Downtown Dinner 2002 - Prixe fix: Appetizers were ok, waiter gave me poor suggestion..try the potato stuff kanish best one.",
+    "review": "Downtown Dinner 2002 - Prixe fix: Appetizers were ok, waiter gave me poor suggestion..try the potato stuff kanish best one."
+  },
+  {
+    "answer": "[[\"jelly fish\", \"POSITIVE\"], [\"drunken chicken\", \"POSITIVE\"], [\"soupy dumplings\", \"POSITIVE\"], [\"stir fry blue crab\", \"POSITIVE\"]]",
+    "demo_id": "review:I recommend the jelly fish, drunken chicken and the soupy dumplings, certainly the stir fry blue crab.",
+    "review": "I recommend the jelly fish, drunken chicken and the soupy dumplings, certainly the stir fry blue crab."
+  },
+  {
+    "answer": "[[\"noodles with shrimp and chicken and coconut juice\", \"POSITIVE\"]]",
+    "demo_id": "review:noodles with shrimp and chicken and coconut juice is the MUST!",
+    "review": "noodles with shrimp and chicken and coconut juice is the MUST!"
+  },
+  {
+    "answer": "[[\"martini\", \"POSITIVE\"], [\"Vanilla Shanty\", \"POSITIVE\"], [\"setting\", \"POSITIVE\"], [\"music\", \"POSITIVE\"]]",
+    "demo_id": "review:You can get a completely delish martini in a glass (that's about 2 1/2 drinks) for $8.50 (I recommend the Vanilla Shanty, mmmm!) in a great homey setting with great music.",
+    "review": "You can get a completely delish martini in a glass (that's about 2 1/2 drinks) for $8.50 (I recommend the Vanilla Shanty, mmmm!) in a great homey setting with great music."
+  },
+  {
+    "answer": "[[\"dishes\", \"POSITIVE\"], [\"lamb sausages\", \"POSITIVE\"], [\"sardines with biscuits\", \"POSITIVE\"], [\"large whole shrimp\", \"POSITIVE\"], [\"pistachio ice cream\", \"POSITIVE\"]]",
+    "demo_id": "review:The dishes offered were unique, very tasty and fresh from the lamb sausages, sardines with biscuits, large whole shrimp to the amazing pistachio ice cream (the best and freshest I've ever had).",
+    "review": "The dishes offered were unique, very tasty and fresh from the lamb sausages, sardines with biscuits, large whole shrimp to the amazing pistachio ice cream (the best and freshest I've ever had)."
+  },
+  {
+    "answer": "[[\"Leon\", \"POSITIVE\"], [\"French bistro fare\", \"POSITIVE\"], [\"specials\", \"POSITIVE\"], [\"atmosphere\", \"POSITIVE\"]]",
+    "demo_id": "review:Leon is an East Village gem: casual but hip, with well prepared basic French bistro fare, good specials, a warm and lively atmosphere.",
+    "review": "Leon is an East Village gem: casual but hip, with well prepared basic French bistro fare, good specials, a warm and lively atmosphere."
+  },
+  {
+    "answer": "[[\"service\", \"NEGATIVE\"]]",
+    "demo_id": "review:The service was terrible, we had to wait for everything and ask several of different people for the same thing before we were allowed to be served.",
+    "review": "The service was terrible, we had to wait for everything and ask several of different people for the same thing before we were allowed to be served."
+  }
+]

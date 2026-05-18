@@ -1,0 +1,52 @@
+[
+  {
+    "answer": "[[\"spices\", \"POSITIVE\"], [\"onions\", \"POSITIVE\"], [\"eggs\", \"POSITIVE\"], [\"roti\", \"POSITIVE\"]]",
+    "demo_id": "review:Delicate spices, onions, eggs and a kick-ass roti.",
+    "review": "Delicate spices, onions, eggs and a kick-ass roti."
+  },
+  {
+    "answer": "[[\"food\", \"POSITIVE\"], [\"French Onion soup\", \"NEUTRAL\"], [\"desserts\", \"NEGATIVE\"]]",
+    "demo_id": "review:The food was average to above-average; the French Onion soup filling yet not overly impressive, and the desserts not brilliant in any way.",
+    "review": "The food was average to above-average; the French Onion soup filling yet not overly impressive, and the desserts not brilliant in any way."
+  },
+  {
+    "answer": "[[\"menu\", \"NEGATIVE\"], [\"ingredients\", \"NEGATIVE\"], [\"fish\", \"NEGATIVE\"], [\"rice\", \"NEGATIVE\"]]",
+    "demo_id": "review:limited menu, no-so-fresh ingredients, thinly-sliced fish, fall-apart rice.",
+    "review": "limited menu, no-so-fresh ingredients, thinly-sliced fish, fall-apart rice."
+  },
+  {
+    "answer": "[[\"Service\", \"NEUTRAL\"]]",
+    "demo_id": "review:Service is not exactly five star, but thats not really a big deal.",
+    "review": "Service is not exactly five star, but thats not really a big deal."
+  },
+  {
+    "answer": "[[\"dishes\", \"POSITIVE\"], [\"lamb sausages\", \"POSITIVE\"], [\"sardines with biscuits\", \"POSITIVE\"], [\"large whole shrimp\", \"POSITIVE\"], [\"pistachio ice cream\", \"POSITIVE\"]]",
+    "demo_id": "review:The dishes offered were unique, very tasty and fresh from the lamb sausages, sardines with biscuits, large whole shrimp to the amazing pistachio ice cream (the best and freshest I've ever had).",
+    "review": "The dishes offered were unique, very tasty and fresh from the lamb sausages, sardines with biscuits, large whole shrimp to the amazing pistachio ice cream (the best and freshest I've ever had)."
+  },
+  {
+    "answer": "[[\"mussles\", \"NEGATIVE\"], [\"seabass\", \"NEGATIVE\"], [\"goat cheese salad\", \"NEGATIVE\"], [\"penne w/ chicken\", \"NEGATIVE\"]]",
+    "demo_id": "review:The mussles were the fishiest things I've ever tasted, the seabass was bland, the goat cheese salad was missing the goat cheese, the penne w/ chicken had bones in it... It was disgusting.",
+    "review": "The mussles were the fishiest things I've ever tasted, the seabass was bland, the goat cheese salad was missing the goat cheese, the penne w/ chicken had bones in it... It was disgusting."
+  },
+  {
+    "answer": "[[\"jelly fish\", \"POSITIVE\"], [\"drunken chicken\", \"POSITIVE\"], [\"soupy dumplings\", \"POSITIVE\"], [\"stir fry blue crab\", \"POSITIVE\"]]",
+    "demo_id": "review:I recommend the jelly fish, drunken chicken and the soupy dumplings, certainly the stir fry blue crab.",
+    "review": "I recommend the jelly fish, drunken chicken and the soupy dumplings, certainly the stir fry blue crab."
+  },
+  {
+    "answer": "[[\"sushi\", \"POSITIVE\"], [\"ceviche mix (special)\", \"POSITIVE\"], [\"crab dumplings\", \"POSITIVE\"], [\"assorted sashimi\", \"POSITIVE\"], [\"sushi\", \"POSITIVE\"], [\"rolls\", \"POSITIVE\"], [\"two types of sake\", \"POSITIVE\"], [\"banana tempura\", \"POSITIVE\"]]",
+    "demo_id": "review:We are very particular about sushi and were both please with every choice which included: ceviche mix (special), crab dumplings, assorted sashimi, sushi and rolls, two types of sake, and the banana tempura.",
+    "review": "We are very particular about sushi and were both please with every choice which included: ceviche mix (special), crab dumplings, assorted sashimi, sushi and rolls, two types of sake, and the banana tempura."
+  },
+  {
+    "answer": "[[\"service\", \"POSITIVE\"], [\"restaurant\", \"NEGATIVE\"]]",
+    "demo_id": "review:The service was the only thing good about this restaurant.",
+    "review": "The service was the only thing good about this restaurant."
+  },
+  {
+    "answer": "[[\"Leon\", \"POSITIVE\"], [\"French bistro fare\", \"POSITIVE\"], [\"specials\", \"POSITIVE\"], [\"atmosphere\", \"POSITIVE\"]]",
+    "demo_id": "review:Leon is an East Village gem: casual but hip, with well prepared basic French bistro fare, good specials, a warm and lively atmosphere.",
+    "review": "Leon is an East Village gem: casual but hip, with well prepared basic French bistro fare, good specials, a warm and lively atmosphere."
+  }
+]
